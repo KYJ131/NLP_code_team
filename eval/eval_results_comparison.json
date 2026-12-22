@@ -1,0 +1,36 @@
+{
+  "5docs_512tok": [
+    {
+      "question_id": "Q1",
+      "bleu": 0.0532,
+      "ppl": 5.07
+    },
+    {
+      "question_id": "Q2",
+      "bleu": 0.0055,
+      "ppl": 4.94
+    },
+    {
+      "question_id": "Q3",
+      "bleu": 0.013,
+      "ppl": 5.65
+    }
+  ],
+  "full8_1024tok": [
+    {
+      "question_id": "Q1",
+      "bleu": 0.0077,
+      "ppl": 3.56
+    },
+    {
+      "question_id": "Q2",
+      "bleu": 0.0069,
+      "ppl": 2.32
+    },
+    {
+      "question_id": "Q3",
+      "bleu": 0.0297,
+      "ppl": 4.77
+    }
+  ]
+}
